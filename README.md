@@ -22,6 +22,14 @@
 - Экспорт/импорт `.fpbackup` с паролем по желанию, сброс PIN при импорте, автобэкап при выходе
 - Английский и русский, тёмная тема Nordic Night
 
+## Сборка на Windows без Visual Studio (Zig)
+Нужны Python 3 и один раз `pip install ziglang`.
+```
+python tools/build_zig.py          собрать dist\Finpulse.exe
+python tools/build_zig.py tests    собрать и прогнать тесты
+```
+Иконку рисует `tools/mkicon.cpp`, результат лежит в `src/resources/finpulse.ico`.
+
 ## Сборка на Windows (MSVC)
 Нужны Visual Studio 2022 или Build Tools 2022 с компонентом "Desktop development with C++" (включает CMake, Ninja и Windows SDK).
 ```
